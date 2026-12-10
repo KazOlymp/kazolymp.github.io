@@ -1,5 +1,6 @@
 // Everything the site offers for download lives in pdf/. List each file here, name: size in KB.
 // olympiad papers: olympiad-year-grade-round-language, for example resp-2024-9-1-kk (add -sol for solutions; 0 = any grade or round)
+// cup: date like "2027-01-24" starts the countdown, form is the link of the Google Form
 window.TAMSHY={
  "pdf": {
   "mat-16-problems-kk": 76,
@@ -107,5 +108,9 @@ window.TAMSHY={
    ]
   }
  ],
- "mentors": []
+ "mentors": [],
+ "cup": {
+  "date": null,
+  "form": null
+ }
 };
