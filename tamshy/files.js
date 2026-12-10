@@ -4,6 +4,9 @@ window.TAMSHY={
  "pdf": {
   "mat-16-problems-kk": 76,
   "mat-16-problems-ru": 70,
+  "mat-5-author-en": 90,
+  "mat-5-author-kk": 117,
+  "mat-5-author-ru": 108,
   "mat-qualitative-kk": 97,
   "mat-qualitative-ru": 90,
   "resp-2026-10-1-kk": 747,
@@ -27,6 +30,34 @@ window.TAMSHY={
   "resp-2026-9-2-ru": 261
  },
  "mat": [
+  {
+   "t": "probs",
+   "c": "75",
+   "n": [
+    "Химия Казахстана: 5 авторских задач",
+    "Қазақстан химиясы: 5 авторлық есеп",
+    "The chemistry of Kazakhstan: 5 original problems"
+   ],
+   "d": [
+    "Сложные задачи с историей. Решения с баллами в конце.",
+    "Оқиғасы бар күрделі есептер. Соңында шешімі мен балы берілген.",
+    "Hard problems with a story. Marked solutions at the end."
+   ],
+   "f": [
+    [
+     "kk",
+     "mat-5-author-kk"
+    ],
+    [
+     "ru",
+     "mat-5-author-ru"
+    ],
+    [
+     "en",
+     "mat-5-author-en"
+    ]
+   ]
+  },
   {
    "t": "probs",
    "c": "16",
