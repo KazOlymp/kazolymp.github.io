@@ -340,7 +340,7 @@ window.TAMSHY={
       "Open the book"
      ],
      "https://openstax.org/details/books/organic-chemistry",
-      1
+     1
     ]
    ]
   },
@@ -366,7 +366,7 @@ window.TAMSHY={
       "Open the book"
      ],
      "https://openstax.org/details/books/chemistry-2e",
-      1
+     1
     ]
    ]
   },
@@ -555,5 +555,6 @@ window.TAMSHY={
  "cup": {
   "date": null,
   "form": null
- }
+ },
+ "tg": "Islam_Keldibaev"
 };
